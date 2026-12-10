@@ -233,7 +233,7 @@ importers:
         specifier: workspace:*
         version: link:../mitthooks
       drizzle-orm:
-        specifier: ^0.44.7
+        specifier: ^0.44.7 || ^0.45.0
         version: 0.44.7(pg@8.23.0)
       pg:
         specifier: ^8.16.3
